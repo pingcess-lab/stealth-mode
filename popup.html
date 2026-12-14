@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+  body { width: 280px; margin: 0; font: 12.5px "Segoe UI","Malgun Gothic",sans-serif; color: #222; }
+  header { background: #107c41; color: #fff; padding: 9px 12px; font-weight: 600; }
+  main { padding: 10px 12px 12px; }
+  label { display: flex; align-items: center; gap: 7px; padding: 4px 0; cursor: pointer; }
+  .row { display: flex; gap: 12px; padding: 4px 0 8px; border-bottom: 1px solid #eee; margin-bottom: 6px; }
+  input[type=text], select { width: 100%; box-sizing: border-box; padding: 4px 6px; border: 1px solid #ccc; border-radius: 3px; font: inherit; }
+  .lbl { color: #666; font-size: 11.5px; margin-top: 8px; }
+  button { margin-top: 10px; width: 100%; padding: 7px; border: 0; border-radius: 4px; background: #107c41; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  .hint { color: #888; font-size: 11px; margin-top: 8px; line-height: 1.5; }
+</style></head>
+<body>
+<header>Sheet Cover</header>
+<main>
+  <label><input type="checkbox" id="enabled"> 켜기</label>
+  <div class="row">
+    <label><input type="radio" name="mode" value="excel"> 엑셀</label>
+    <label><input type="radio" name="mode" value="word"> 워드</label>
+  </div>
+  <label><input type="checkbox" id="topBar"> 맨 위에 오피스 제목 줄</label>
+  <label><input type="checkbox" id="hideLogos"> 로고를 엑셀/워드 표시로 바꾸기</label>
+  <label><input type="checkbox" id="stopVideos"> 자동 재생 영상 멈추고 숨기기</label>
+  <label><input type="checkbox" id="grayscale"> 흑백으로 보기</label>
+  <label><input type="checkbox" id="mute"> 영상 자동 소리 끄기</label>
+  <label><input type="checkbox" id="startCovered"> 열 때 항상 가린 채로 시작</label>
+  <div class="lbl">썸네일·사진</div>
+  <select id="mediaMode">
+    <option value="replace">엑셀 칸 무늬로 바꾸기 (마우스 올리면 보임)</option>
+    <option value="blur">흐리게 (마우스 올리면 선명)</option>
+    <option value="off">그대로 두기</option>
+  </select>
+  <div class="lbl">탭 제목 (엑셀)</div><input type="text" id="titleExcel">
+  <div class="lbl">탭 제목 (워드)</div><input type="text" id="titleWord">
+  <button id="toggle">지금 가리기 / 되돌리기</button>
+  <div class="hint">단축키 <b>Alt+Q</b> · 바꾸려면 chrome://extensions/shortcuts<br>멈춘 영상은 직접 클릭하면 재생돼요.</div>
+</main>
+<script src="popup.js"></script>
+</body></html>
