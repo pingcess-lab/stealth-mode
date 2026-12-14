@@ -190,14 +190,18 @@
     html.ov-repl .ytp-cued-thumbnail-overlay-image, html.ov-repl .ytp-videowall-still-image,
     html.ov-repl .ytp-tooltip-bg, html.ov-repl .ytp-storyboard-framepreview-img {
       background-image: var(--ov-pattern) !important; }
-    html.ov-repl a:hover img, html.ov-repl [role="button"]:hover img, html.ov-repl article:hover img,
-    html.ov-repl ytd-thumbnail:hover img, html.ov-repl ytcp-thumbnail:hover img,
-    html.ov-repl div:hover > img, html.ov-repl img:hover { content: normal !important; }
+    /* 마우스 올림 규칙은 위 칸 무늬 규칙(0,3,2)보다 세야 함 → 같은 img.ov-r:not(.ov-keep) 를 붙여 (0,4,x) */
+    html.ov-repl a:hover img.ov-r:not(.ov-keep), html.ov-repl [role="button"]:hover img.ov-r:not(.ov-keep),
+    html.ov-repl article:hover img.ov-r:not(.ov-keep), html.ov-repl ytd-thumbnail:hover img.ov-r:not(.ov-keep),
+    html.ov-repl ytcp-thumbnail:hover img.ov-r:not(.ov-keep), html.ov-repl div:hover > img.ov-r:not(.ov-keep),
+    html.ov-repl img.ov-r:not(.ov-keep):hover { content: normal !important; }
     html.ov-repl video, html.ov-repl canvas { opacity: .03 !important; transition: opacity .12s ease; }
     html.ov-repl video:hover, html.ov-repl canvas:hover, html.ov-repl a:hover video,
     html.ov-repl div:hover > video, html.ov-repl article:hover video { opacity: 1 !important; }
     /* 자동 재생 영상 숨김: 직접 클릭해 튼 영상(.ov-allowed)만 보임 */
     html.ov-novid.ov-novid video:not(.ov-allowed) { opacity: 0 !important; }
+    /* 유튜브 썸네일 마우스 올림 미리보기 창이 썸네일을 덮어 :hover 를 가로챔 → 자동 재생을 막을 땐 창 자체를 없앰 */
+    html.ov-novid ytd-video-preview, html.ov-novid #video-preview { display: none !important; }
     /* 로고 숨김 + 엑셀/워드 표시 */
     html.ov-logos .ov-logo-hidden { display: none !important; }
     .ov-badge { display: inline-flex !important; align-items: center; gap: 6px; height: 24px; padding: 0 4px;
