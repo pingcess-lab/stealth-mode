@@ -1,4 +1,4 @@
-# Sheet Cover (크롬 확장)
+# stealth-mode (크롬 확장)
 
 유튜브 · 유튜브 스튜디오 · 인스타그램 화면을 표·문서처럼 보이게 바꿔 주는 크롬 확장입니다.
 
@@ -14,11 +14,11 @@
 
 ## 설치
 1. 이 페이지의 **Code → Download ZIP**을 누르거나 아래 주소에서 zip을 받습니다.
-   `https://github.com/pingcess-lab/sheet-cover/archive/refs/heads/main.zip`
+   `https://github.com/pingcess-lab/stealth-mode/archive/refs/heads/main.zip`
 2. 받은 zip을 문서 폴더 등에 압축을 풉니다.
 3. 크롬 주소창에 `chrome://extensions`를 입력하고, 오른쪽 위 **개발자 모드**를 켭니다.
 4. **압축해제된 확장 프로그램을 로드합니다**를 누르고, 압축을 푼 폴더를 선택합니다. 그 폴더 안에 `manifest.json`이 있어야 합니다.
-5. 퍼즐 아이콘에서 Sheet Cover를 고정하면 설정을 바꾸기 편합니다.
+5. 퍼즐 아이콘에서 stealth-mode를 고정하면 설정을 바꾸기 편합니다.
 
 단축키를 바꾸려면 `chrome://extensions/shortcuts`에서 바꿉니다.
 
